@@ -239,7 +239,7 @@ const PengajuanPage: React.FC = () => {
       formData.append('layananId', selectedLayanan.id.toString());
       formData.append('keperluan', keterangan);
       formData.append('namaPemohon', user.nama);
-      formData.append('nikPemohon', user.nik);
+      formData.append('nikPemohon', user.nik || '');
       formData.append('emailPemohon', user.email);
       formData.append('noHpPemohon', user.noHp || '');
       formData.append('alamatPemohon', user.alamat || '');
